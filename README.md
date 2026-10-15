@@ -62,12 +62,6 @@
 
 <div align="center">
 
-  [tumblr for art](https://www.tumblr.com/something-more-interesting)
-
-<p align="center">   </p>
-
-<div align="center">
-
   [pinterest (WENT BACK TO MY OLD PINTEREST, OTHER PINTEREST ACCOUNT WONT BE POSTED ON ANYMORE!)](https://www.pinterest.com/ihaveahugecrushonyoufreddyfazb/)
 
 <p align="center">   </p>
