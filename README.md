@@ -26,7 +26,7 @@
 
 <p align="center"> minor (14+) </p>
 
-<p align=“center”> istp, sp 9w1 </p>
+<p align="center"> istp, sp 9w1 </p>
 
 <p align="center"> both of my strawpages are a work in progress 💔 </p>
 
