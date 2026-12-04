@@ -70,6 +70,12 @@
 
 <div align="center">
 
+  [tumblr](https://www.tumblr.com/angl-wingz)
+
+<p align="center">   </p>
+
+<div align="center">
+
   <img width="1280" height="121" alt="image" src="https://github.com/user-attachments/assets/fae82004-c74d-46e5-ac50-5ad1f1ebbe63" />
 
 </div>
