@@ -113,4 +113,4 @@
 
 </div>
 
-<p align="center"> pfp by @dcmm1604 on pin , boombox graphic by @doomthusiast on tumblr
+<p align="center"> boombox graphic by @doomthusiast on tumblr
